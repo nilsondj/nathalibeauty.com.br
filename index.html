@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Náthali Beauty · Consultora de beleza Natura e Avon</title>
+<meta name="description" content="Náthali Zingaro, consultora de beleza Natura e Avon. Perfumes, maquiagem, cuidados com a pele e presentes com atendimento pessoal.">
+<style>
+  :root{
+    --cream:#fbf5f1; --blush:#f3dcd4; --rose:#c76b5b; --rose-dark:#9c4a3c;
+    --ink:#2b1f1c; --muted:#7a6660; --line:#ecd9d1; --white:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  .serif{font-family:Georgia,"Times New Roman",serif}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:22px 0}
+  .bar{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-family:Georgia,serif;font-size:24px;color:var(--ink);text-decoration:none;letter-spacing:.3px}
+  .logo span{color:var(--rose);font-style:italic}
+  .ig{color:var(--rose-dark);text-decoration:none;font-size:15px;font-weight:600}
+  .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;padding:40px 24px 80px}
+  .eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--rose);margin-bottom:16px}
+  h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(40px,6vw,62px);line-height:1.08;letter-spacing:-.5px}
+  h1 em{color:var(--rose)}
+  .lead{color:var(--muted);font-size:19px;margin-top:20px;max-width:480px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;padding:15px 26px;border-radius:40px;text-decoration:none;font-weight:600;font-size:16px}
+  .btn.main{background:var(--rose);color:#fff}
+  .btn.main:hover{background:var(--rose-dark)}
+  .btn.soft{background:var(--white);color:var(--rose-dark);border:1px solid var(--line)}
+  .art{position:relative;aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,var(--blush),#e8b9ab 60%,#d48f7e);overflow:hidden;box-shadow:0 20px 50px rgba(156,74,60,.15)}
+  .art svg{position:absolute;inset:0;width:100%;height:100%}
+  .badge{position:absolute;left:18px;bottom:36px;background:var(--white);border-radius:16px;padding:14px 18px;box-shadow:0 10px 30px rgba(0,0,0,.08);font-size:14px;color:var(--muted)}
+  .badge strong{display:block;color:var(--ink);font-size:16px}
+  section{padding:76px 0}
+  h2{font-family:Georgia,serif;font-weight:normal;font-size:clamp(30px,4vw,40px);margin-bottom:10px;text-align:center}
+  .sub{color:var(--muted);text-align:center;margin-bottom:40px}
+  .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .cat{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px 22px;text-align:center}
+  .cat .ic{width:54px;height:54px;border-radius:50%;background:var(--blush);display:grid;place-items:center;margin:0 auto 14px;color:var(--rose-dark);font-size:24px}
+  .cat h3{font-size:18px;margin-bottom:4px}
+  .cat p{color:var(--muted);font-size:15px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+  .step{text-align:center;padding:10px}
+  .step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;margin:0 auto 14px;border-radius:50%;background:var(--rose);color:#fff;font-family:Georgia,serif;font-size:20px}
+  .step h3{font-size:18px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:15.5px}
+  .band{background:var(--blush)}
+  .about{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+  .about h2{text-align:left}
+  .about p{color:#4d3c37;margin-top:12px}
+  .quote{font-family:Georgia,serif;font-style:italic;font-size:26px;line-height:1.35;color:var(--rose-dark)}
+  .cta{text-align:center}
+  .cta .btns{justify-content:center}
+  footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:13.5px}
+  footer a{color:var(--rose-dark)}
+  @media (max-width:820px){
+    .hero{grid-template-columns:1fr;padding:20px 24px 56px}
+    .art{max-width:360px;margin:0 auto;width:100%}
+    .cats{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#">Náthali <span>Beauty</span></a>
+    <a class="ig" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Consultora de beleza Natura e Avon</p>
+    <h1>Beleza que <em>cuida</em> de você, com atendimento de verdade.</h1>
+    <p class="lead">Sou a Náthali. Te ajudo a escolher o perfume, a maquiagem ou o presente certo, e você compra com a tranquilidade de falar com uma pessoa.</p>
+    <div class="btns">
+      <a class="btn main" href="https://www.minhaloja.natura.com.br/consultoria/zingaro" target="_blank" rel="noopener">Comprar na minha loja</a>
+      <a class="btn soft" href="https://ig.me/m/nathzingaro" target="_blank" rel="noopener">Falar comigo</a>
+    </div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+      <circle cx="320" cy="90" r="70" fill="#fff" opacity=".18"/>
+      <circle cx="70" cy="420" r="110" fill="#fff" opacity=".12"/>
+      <g transform="translate(120 150)">
+        <rect x="40" y="0" width="80" height="34" rx="8" fill="#9c4a3c"/>
+        <rect x="52" y="34" width="56" height="22" fill="#b86354"/>
+        <rect x="0" y="56" width="160" height="200" rx="40" fill="#fff" opacity=".9"/>
+        <rect x="0" y="56" width="160" height="200" rx="40" fill="none" stroke="#9c4a3c" stroke-width="3" opacity=".35"/>
+        <text x="80" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-style="italic" fill="#9c4a3c">Náthali</text>
+        <text x="80" y="180" text-anchor="middle" font-family="Georgia,serif" font-size="13" letter-spacing="4" fill="#c76b5b">BEAUTY</text>
+      </g>
+      <g transform="translate(60 300)">
+        <rect x="0" y="0" width="34" height="90" rx="10" fill="#fff" opacity=".85"/>
+        <rect x="4" y="-36" width="26" height="40" rx="6" fill="#c76b5b"/>
+      </g>
+    </svg>
+    <div class="badge"><strong>Atendimento pessoal</strong>pelo Instagram</div>
+  </div>
+</div>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <h2>O que você encontra</h2>
+    <p class="sub">Produtos Natura e Avon para você e para presentear.</p>
+    <div class="cats">
+      <div class="cat"><div class="ic serif">✦</div><h3>Perfumaria</h3><p>Fragrâncias femininas, masculinas e infantis.</p></div>
+      <div class="cat"><div class="ic serif">◐</div><h3>Maquiagem</h3><p>Base, batom, máscara e tudo para o dia a dia.</p></div>
+      <div class="cat"><div class="ic serif">❀</div><h3>Cuidados com a pele</h3><p>Hidratantes, protetores e tratamentos.</p></div>
+      <div class="cat"><div class="ic serif">≋</div><h3>Cabelos</h3><p>Shampoos, condicionadores e finalizadores.</p></div>
+      <div class="cat"><div class="ic serif">◇</div><h3>Corpo e banho</h3><p>Sabonetes, óleos e cremes perfumados.</p></div>
+      <div class="cat"><div class="ic serif">♡</div><h3>Presentes</h3><p>Kits prontos e sugestões para cada ocasião.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Como comprar</h2>
+    <p class="sub">Simples, do seu jeito.</p>
+    <div class="steps">
+      <div class="step"><h3>Escolha</h3><p>Veja os produtos na minha loja online ou me peça uma indicação.</p></div>
+      <div class="step"><h3>Fale comigo</h3><p>Tire dúvidas pelo Instagram. Eu te ajudo a encontrar o produto certo.</p></div>
+      <div class="step"><h3>Receba</h3><p>Finalize o pedido e receba os seus produtos com todo o cuidado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <p class="quote">"Cada cliente tem um gosto. Meu trabalho é ouvir e indicar o que combina com você."</p>
+    <div>
+      <h2>Prazer, Náthali</h2>
+      <p>Sou consultora de beleza Natura e Avon e gosto de ajudar cada pessoa a encontrar o produto que tem a ver com ela, seja um perfume para o dia a dia, uma maquiagem nova ou aquele presente especial.</p>
+      <p>Pode me chamar sem compromisso: eu respondo, explico e indico.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <h2>Vamos encontrar o seu próximo favorito?</h2>
+    <p class="sub">Escolha como prefere começar.</p>
+    <div class="btns">
+      <a class="btn main" href="https://www.minhaloja.natura.com.br/consultoria/zingaro" target="_blank" rel="noopener">Comprar na minha loja</a>
+      <a class="btn soft" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> Náthali Zingaro · Consultora de beleza independente · <a href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a><br>Natura e Avon são marcas de seus respectivos titulares.</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
