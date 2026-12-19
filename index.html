@@ -63,6 +63,7 @@
     .steps{grid-template-columns:1fr}
     .about{grid-template-columns:1fr}
   }
+  #visitas b{color:var(--rose-dark);font-weight:700;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -156,8 +157,23 @@
 </section>
 
 <footer>
-  <div class="wrap">© <span id="y"></span> Náthali Zingaro · Consultora de beleza independente · <a href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a><br>Natura e Avon são marcas de seus respectivos titulares.</div>
+  <div class="wrap">© <span id="y"></span> Náthali Zingaro · Consultora de beleza independente · <a href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a><br>Natura e Avon são marcas de seus respectivos titulares.<span id="visitas" hidden><br><b></b> <i style="font-style:normal">visitas</i></span></div>
 </footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+/* Contador de visitantes (abacus.jasoncameron.dev, gratuito e sem conta). Conta uma visita por sessão do navegador. */
+(function(){
+  var el=document.getElementById('visitas'); if(!el||!window.fetch) return;
+  var url='https://abacus.jasoncameron.dev/', ns='nilsondj-sites', key='nathalibeauty.com.br', flag='visita-contada-'+key, seen=false;
+  try{seen=sessionStorage.getItem(flag)==='1';}catch(e){}
+  fetch(url+(seen?'get/':'hit/')+ns+'/'+key).then(function(r){if(!r.ok) throw r.status; return r.json();}).then(function(d){
+    if(typeof d.value!=='number') return;
+    try{sessionStorage.setItem(flag,'1');}catch(e){}
+    el.querySelector('b').textContent=d.value.toLocaleString('pt-BR');
+    el.querySelector('i').textContent=d.value===1?'visita':'visitas';
+    el.hidden=false;
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
