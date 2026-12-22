@@ -27,6 +27,8 @@
   .logo img{display:block;height:74px;width:auto}
   @media(max-width:600px){.logo img{height:58px}}
   .ig{color:var(--rose-dark);text-decoration:none;font-size:15px;font-weight:600}
+  .redes{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+  @media(max-width:600px){.redes{flex-direction:column;align-items:flex-end;gap:2px}.redes .ig{font-size:13px}}
   .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;padding:40px 24px 80px}
   .eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--rose);margin-bottom:16px}
   h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(40px,6vw,62px);line-height:1.08;letter-spacing:-.5px}
@@ -77,7 +79,11 @@
 <header>
   <div class="wrap bar">
     <a class="logo" href="#"><img src="/assets/logo.svg" alt="Náthali Beauty" width="161" height="74"></a>
-    <a class="ig" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a>
+    <div class="redes">
+      <a class="ig" href="https://www.instagram.com/nathalibeauty.oficial/" target="_blank" rel="noopener">@nathalibeauty.oficial</a>
+      <a class="ig" href="https://www.facebook.com/nathalibeauty.oficial" target="_blank" rel="noopener">Facebook</a>
+      <a class="ig" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a>
+    </div>
   </div>
 </header>
 
@@ -158,13 +164,15 @@
     <div class="btns">
       <a class="btn main" href="https://www.minhaloja.natura.com/consultoria/zingaro?marca=natura" target="_blank" rel="noopener">Comprar na loja Natura</a>
       <a class="btn main" href="https://www.minhaloja.natura.com/consultoria/zingaro?marca=avon" target="_blank" rel="noopener">Comprar na loja Avon</a>
-      <a class="btn soft" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      <a class="btn soft" href="https://www.instagram.com/nathalibeauty.oficial/" target="_blank" rel="noopener">Instagram @nathalibeauty.oficial</a>
+      <a class="btn soft" href="https://www.facebook.com/nathalibeauty.oficial" target="_blank" rel="noopener">Facebook Náthali Beauty</a>
+      <a class="btn soft" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">Instagram @nathzingaro</a>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">© <span id="y"></span> Náthali Zingaro · Consultora de beleza independente · <a href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a><br>Natura e Avon são marcas de seus respectivos titulares.<span id="visitas" hidden><br><b></b> <i style="font-style:normal">visitas</i></span></div>
+  <div class="wrap">© <span id="y"></span> Náthali Zingaro · Consultora de beleza independente · <a href="https://www.instagram.com/nathalibeauty.oficial/" target="_blank" rel="noopener">Instagram @nathalibeauty.oficial</a> · <a href="https://www.facebook.com/nathalibeauty.oficial" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a><br>Natura e Avon são marcas de seus respectivos titulares.<span id="visitas" hidden><br><b></b> <i style="font-style:normal">visitas</i></span></div>
 </footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <script>
