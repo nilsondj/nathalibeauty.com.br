@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Náthali Beauty · Consultora de beleza Natura e Avon</title>
 <meta name="description" content="Náthali Zingaro, consultora de beleza Natura e Avon. Perfumes, maquiagem, cuidados com a pele e presentes com atendimento pessoal.">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta name="theme-color" content="#9c4a3c">
 <style>
   :root{
     --cream:#fbf5f1; --blush:#f3dcd4; --rose:#c76b5b; --rose-dark:#9c4a3c;
@@ -19,6 +24,8 @@
   .bar{display:flex;justify-content:space-between;align-items:center}
   .logo{font-family:Georgia,serif;font-size:24px;color:var(--ink);text-decoration:none;letter-spacing:.3px}
   .logo span{color:var(--rose);font-style:italic}
+  .logo img{display:block;height:58px;width:auto}
+  @media(max-width:600px){.logo img{height:46px}}
   .ig{color:var(--rose-dark);text-decoration:none;font-size:15px;font-weight:600}
   .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;padding:40px 24px 80px}
   .eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--rose);margin-bottom:16px}
@@ -69,7 +76,7 @@
 <body>
 <header>
   <div class="wrap bar">
-    <a class="logo" href="#">Náthali <span>Beauty</span></a>
+    <a class="logo" href="#"><img src="/assets/logo.svg" alt="Náthali Beauty" width="126" height="58"></a>
     <a class="ig" href="https://www.instagram.com/nathzingaro/" target="_blank" rel="noopener">@nathzingaro</a>
   </div>
 </header>
